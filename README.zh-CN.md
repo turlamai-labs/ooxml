@@ -2,7 +2,7 @@
 
 [English](README.md) · **中文**
 
-[![CI](https://github.com/turlamai/ooxml/actions/workflows/ci.yml/badge.svg)](https://github.com/turlamai/ooxml/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![CI](https://github.com/turlamai-labs/ooxml/actions/workflows/ci.yml/badge.svg)](https://github.com/turlamai-labs/ooxml/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 `ooxml` 处理 **ECMA-376** 文档（`.docx`、`.pptx`、`.xlsx`）的容器层：由关系串联起来的 XML 部件组成的 zip 归档。它不解释 WordprocessingML 或 DrawingML，只负责给你部件、关系、内容类型和校验器，XML 由你自己处理。
 
@@ -56,7 +56,7 @@ raco setup --check-pkg-deps -l ooxml
 
 CI 在 Linux、macOS、Windows 上检查这些步骤。`ooxml` 是公开的
 `require` 模块路径；运行时不需要 Office、Python 或网络。如发现问题，请在
-[GitHub Issues](https://github.com/turlamai/ooxml/issues)
+[GitHub Issues](https://github.com/turlamai-labs/ooxml/issues)
 提交脱敏的最小包示例，避免上传专有文档。
 
 ## 许可证

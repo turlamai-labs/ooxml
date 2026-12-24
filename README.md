@@ -2,7 +2,7 @@
 
 **English** · [中文](README.zh-CN.md)
 
-[![CI](https://github.com/turlamai/ooxml/actions/workflows/ci.yml/badge.svg)](https://github.com/turlamai/ooxml/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![CI](https://github.com/turlamai-labs/ooxml/actions/workflows/ci.yml/badge.svg)](https://github.com/turlamai-labs/ooxml/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 `ooxml` works with the container layer of **ECMA-376** documents —
 `.docx`, `.pptx` and `.xlsx` files: zip archives of XML parts wired
@@ -76,7 +76,7 @@ These steps are covered by the Linux/macOS/Windows CI matrix. Racket
 module path `ooxml` is the public API; nothing needs Office, Python or
 a network connection at runtime. For bugs, submit a minimal package
 reproducer (no proprietary documents) to
-[GitHub Issues](https://github.com/turlamai/ooxml/issues).
+[GitHub Issues](https://github.com/turlamai-labs/ooxml/issues).
 
 ## License
 
