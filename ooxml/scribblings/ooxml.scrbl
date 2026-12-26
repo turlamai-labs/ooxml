@@ -7,7 +7,7 @@
 @(define ooxml-eval (make-base-eval #:lang 'racket/base '(require ooxml)))
 
 @title[#:tag "ooxml"]{ooxml: OOXML packages}
-@author{turinglambdaai}
+@author{TurLamAI}
 
 @defmodule[ooxml]
 
