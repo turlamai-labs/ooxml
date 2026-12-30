@@ -31,8 +31,8 @@ jobs:
       - name: Reject checked-in generated Scribble output
         shell: bash
         run: |
-          if git ls-files -- 'ooxml/doc/**' | grep -q .; then
-            echo "::error::Generated documentation under ooxml/doc/ must not be committed."
+          if git ls-files -- 'ooxml-doc/doc/**' | grep -q .; then
+            echo "::error::Generated documentation under ooxml-doc/doc/ must not be committed."
             exit 1
           fi
       - name: Install package
@@ -42,4 +42,7 @@ jobs:
       - name: Run documented quickstart
         run: racket ooxml/examples/quickstart.rkt
       - name: Build Scribble manual and verify package dependencies
-        run: raco setup --check-pkg-deps -l ooxml
+        run: raco setup --check-pkg-deps -l ooxml ooxml-doc
+      - name: Render the manual from ooxml-doc/
+        shell: bash
+        run: raco scribble --htmls --dest "$(pwd)/ooxml-doc-render" ooxml-doc/scribblings/ooxml.scrbl
