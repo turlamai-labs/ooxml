@@ -2,7 +2,7 @@
 ;; Unit tests for ooxml. Everything runs on packages assembled in memory; no
 ;; Office file ships with the repo, so the fixtures are readable here.
 (require rackunit racket/file racket/list racket/port racket/string file/unzip
-         (file "../zip.rkt") (file "../rels.rkt") (file "../package.rkt"))
+         (file "../ooxml/zip.rkt") (file "../ooxml/rels.rkt") (file "../ooxml/package.rkt"))
 
 (define CT
   (string-append
