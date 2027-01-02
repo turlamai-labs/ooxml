@@ -41,7 +41,7 @@ raco pkg install ooxml
 ## API 文档与开发
 
 完整的部件表模型、关系与内容类型契约、裁剪与校验规则以及 zip 层请查阅
-[Scribble API 文档](ooxml/scribblings/ooxml.scrbl)；文档中的
+[Scribble API 文档](ooxml-doc/scribblings/ooxml.scrbl)；文档中的
 `scribble/example` 会在构建时真实执行。
 [独立入门示例](ooxml/examples/quickstart.rkt)从零构造一个包、校验并经磁盘往返。
 

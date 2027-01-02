@@ -8,4 +8,4 @@
 (define pkg-desc "Pure-Racket OOXML (OPC) package layer: zip reader/writer with deflate, relationships, content types, reachability pruning and a package consistency checker for .docx/.xlsx/.pptx")
 (define pkg-authors '("turlamai"))
 (define license 'MIT)
-(define test-omit-paths '("ooxml/scribblings"))
+(define test-omit-paths '("ooxml-doc"))

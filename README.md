@@ -56,7 +56,7 @@ and a missing `officeDocument` relationship.
 
 ## API documentation and development
 
-The [Scribble API reference](ooxml/scribblings/ooxml.scrbl) defines the
+The [Scribble API reference](ooxml-doc/scribblings/ooxml.scrbl) defines the
 part-table model, relationship and content-type contracts, the pruning
 and validation rules and the zip layer. Its quickstart uses
 `scribble/example` and is evaluated during documentation builds. The
